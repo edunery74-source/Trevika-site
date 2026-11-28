@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="TREVIKA — Estúdio criativo completo. Design, vídeos e identidade visual para impulsionar negócios.">
+  <title>TREVIKA | Estúdio Criativo</title>
+  <style>
+    :root{--bg:#080808;--panel:#121212;--white:#f5f5f5;--muted:#aaa;--silver:#c5c5c5;--border:#292929}
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{background:var(--bg);color:var(--white);font-family:Arial,Helvetica,sans-serif;line-height:1.6}
+    a{color:inherit;text-decoration:none}
+    .container{width:min(1100px,90%);margin:auto}
+    header{position:sticky;top:0;z-index:5;background:#090909ed;border-bottom:1px solid var(--border)}
+    nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .logo{font-size:26px;font-weight:900;letter-spacing:5px}
+    .logo span,h1 span{color:var(--silver)}
+    .links{display:flex;gap:22px;font-size:14px;color:#ccc}
+    .links a:hover{color:white}
+    .hero{min-height:550px;display:grid;place-items:center;text-align:center;padding:85px 0;background:radial-gradient(ellipse at center,#292929 0,#111 40%,#080808 75%)}
+    .eyebrow{font-size:11px;letter-spacing:4px;text-transform:uppercase;color:var(--silver);margin-bottom:18px}
+    h1{font-size:clamp(42px,8vw,78px);line-height:1.08;letter-spacing:-3px;margin-bottom:22px}
+    .hero p{max-width:620px;margin:0 auto 30px;color:#bbb;font-size:17px}
+    .btn{display:inline-block;padding:13px 23px;background:#f2f2f2;color:#080808;border:1px solid #f2f2f2;border-radius:5px;font-weight:bold;cursor:pointer}
+    .btn:hover{background:transparent;color:white}
+    .btn.alt{background:transparent;color:white;border-color:#555;margin-left:8px}
+    section{padding:78px 0}
+    .heading{text-align:center;margin-bottom:42px}
+    .heading h2{font-size:clamp(30px,5vw,42px);margin-bottom:8px}
+    .heading p,.muted{color:var(--muted)}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{background:var(--panel);border:1px solid var(--border);border-radius:10px;padding:26px;transition:.2s}
+    .card:hover{transform:translateY(-4px);border-color:#777}
+    .symbol{font-size:27px;margin-bottom:12px}
+    .card h3{font-size:19px;margin-bottom:8px}
+    .card p,.card li{font-size:14px;color:var(--muted)}
+    .card ul{list-style:none;margin-top:13px}
+    .card li{margin:6px 0}
+    .plans{background:#0d0d0d}
+    .tag{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:#ccc}
+    .price{font-size:34px;font-weight:bold;margin:14px 0}
+    .price small{font-size:13px;color:var(--muted);font-weight:normal}
+    .featured{border-color:#aaa;background:linear-gradient(145deg,#202020,#101010)}
+    .plan-link{display:block;text-align:center;padding:11px;border:1px solid #777;border-radius:5px;margin-top:22px;font-weight:bold}
+    .plan-link:hover{background:#fff;color:#000}
+    .calculator{max-width:650px;margin:auto;background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:28px}
+    label{display:block;margin:16px 0 7px;color:#ddd}
+    select,input{width:100%;padding:12px;background:#080808;color:white;border:1px solid #444;border-radius:5px;font-size:15px}
+    .total{margin-top:22px;padding:18px;text-align:center;background:#202020;border-radius:7px}
+    .total strong{display:block;font-size:30px}
+    .about{max-width:750px;text-align:center;margin:auto}
+    .about p{color:var(--muted);margin-top:14px}
+    .contact{text-align:center;background:linear-gradient(160deg,#1b1b1b,#080808)}
+    .contact p{color:var(--muted);margin:12px auto 25px}
+    footer{text-align:center;padding:26px 0;border-top:1px solid var(--border);color:#777;font-size:12px}
+    @media(max-width:760px){.grid{grid-template-columns:1fr}.links{gap:11px;font-size:12px;flex-wrap:wrap;justify-content:center}.hero{min-height:500px}.btn.alt{margin:12px 0 0}}
+    @media(max-width:430px){nav{flex-direction:column;padding:14px 0}.calculator{padding:19px}}
+  </style>
+</head>
+<body>
+<header><div class="container"><nav>
+  <a class="logo" href="#inicio">TRE<span>VIKA</span></a>
+  <div class="links"><a href="#servicos">Serviços</a><a href="#planos">Planos</a><a href="#orcamento">Orçamento</a><a href="#contato">Contato</a></div>
+</nav></div></header>
+
+<main>
+<section class="hero" id="inicio"><div class="container">
+  <div class="eyebrow">Estúdio criativo completo</div>
+  <h1>Ideias que <span>impulsionam.</span></h1>
+  <p>Criatividade, estratégia e design para transformar a comunicação da sua marca e fortalecer sua presença digital.</p>
+  <a class="btn" href="#servicos">Conheça nossos serviços</a>
+  <a class="btn alt" href="#contato">Fale conosco</a>
+</div></section>
+
+<section id="servicos"><div class="container">
+  <div class="heading"><div class="eyebrow">O que fazemos</div><h2>Nossos serviços</h2><p>Soluções criativas para diferentes necessidades.</p></div>
+  <div class="grid">
+    <article class="card"><div class="symbol">✦</div><h3>Design gráfico</h3><p>Materiais visuais para destacar sua marca.</p><ul><li>• Posts para Instagram</li><li>• Stories e banners</li><li>• Flyers e cardápios</li><li>• Artes promocionais</li></ul></article>
+    <article class="card"><div class="symbol">▶</div><h3>Edição de vídeos</h3><p>Conteúdo audiovisual para apresentar produtos e serviços.</p><ul><li>• Reels e vídeos curtos</li><li>• Cortes e legendas</li><li>• Vídeos promocionais</li><li>• Apresentações comerciais</li></ul></article>
+    <article class="card"><div class="symbol">◇</div><h3>Identidade visual</h3><p>Uma apresentação visual consistente para sua empresa.</p><ul><li>• Criação de logotipo</li><li>• Paleta de cores</li><li>• Tipografia</li><li>• Elementos gráficos</li></ul></article>
+    <article class="card"><div class="symbol">▤</div><h3>Planejamento de conteúdo</h3><p>Organização de ideias para manter sua comunicação ativa.</p><ul><li>• Calendário de publicações</li><li>• Ideias de campanhas</li><li>• Legendas</li><li>• Roteiros de vídeos</li></ul></article>
+    <article class="card"><div class="symbol">◎</div><h3>Comunicação comercial</h3><p>Materiais para apresentar produtos e divulgar ofertas.</p><ul><li>• Catálogos digitais</li><li>• Campanhas sazonais</li><li>• Materiais para WhatsApp</li><li>• Apresentação de produtos</li></ul></article>
+    <article class="card"><div class="symbol">＋</div><h3>Projetos personalizados</h3><p>Soluções planejadas conforme o objetivo do cliente.</p><ul><li>• Projetos sob medida</li><li>• Combinação de serviços</li><li>• Atendimento personalizado</li><li>• Orçamento individual</li></ul></article>
+  </div>
+</div></section>
+
+<section class="plans" id="planos"><div class="container">
+  <div class="heading"><div class="eyebrow">Investimento</div><h2>Planos TREVIKA</h2><p>Pacotes iniciais com escopo claro.</p></div>
+  <div class="grid">
+    <article class="card"><div class="tag">Essencial</div><h3>TREVIKA START</h3><div class="price">R$ 59,90</div><ul><li>• 5 artes para redes sociais</li><li>• Design personalizado</li><li>• 1 rodada de ajustes</li></ul><a class="plan-link" href="#contato" onclick="choosePlan('TREVIKA START')">Solicitar plano</a></article>
+    <article class="card featured"><div class="tag">Mais completo</div><h3>TREVIKA PRO</h3><div class="price">R$ 119,90</div><ul><li>• 10 artes para feed</li><li>• 5 Stories</li><li>• Sugestões de legendas</li><li>• 1 rodada de ajustes</li></ul><a class="plan-link" href="#contato" onclick="choosePlan('TREVIKA PRO')">Solicitar plano</a></article>
+    <article class="card"><div class="tag">Recorrente</div><h3>TREVIKA MENSAL</h3><div class="price">R$ 199,90 <small>/ mês</small></div><ul><li>• 8 artes para feed</li><li>• 4 vídeos curtos editados</li><li>• 8 Stories</li><li>• Calendário e legendas</li></ul><a class="plan-link" href="#contato" onclick="choosePlan('TREVIKA MENSAL')">Solicitar plano</a></article>
+  </div>
+  <p class="muted" style="text-align:center;margin-top:20px;font-size:12px">Valores iniciais de referência. Escopo, prazo, materiais fornecidos e ajustes devem ser confirmados antes de cada contratação.</p>
+</div></section>
+
+<section id="orcamento"><div class="container">
+  <div class="heading"><div class="eyebrow">Monte seu projeto</div><h2>Simule seu orçamento</h2><p>Selecione os serviços para obter uma estimativa.</p></div>
+  <div class="calculator">
+    <label for="service">Serviço</label>
+    <select id="service" onchange="calculate()">
+      <option value="59.90">Pacote de 5 artes — R$ 59,90</option>
+      <option value="70">Logotipo simples — R$ 70,00</option>
+      <option value="50">Cardápio digital — R$ 50,00</option>
+      <option value="25">Flyer — R$ 25,00</option>
+      <option value="25">Vídeo curto — R$ 25,00</option>
+      <option value="150">Identidade visual básica — R$ 150,00</option>
+    </select>
+    <label for="quantity">Quantidade</label>
+    <input id="quantity" type="number" min="1" max="50" value="1" oninput="calculate()">
+    <div class="total"><span>Estimativa do projeto</span><strong id="total">R$ 59,90</strong></div>
+    <p class="muted" style="font-size:12px;margin-top:12px">Estimativa não é orçamento fechado. O valor final depende dos detalhes do projeto.</p>
+    <button class="btn" style="width:100%;margin-top:18px" onclick="sendQuote()">Enviar pedido pelo Instagram</button>
+  </div>
+</div></section>
+
+<section><div class="container"><div class="about">
+  <div class="eyebrow">Sobre a TREVIKA</div><h2>Criatividade com propósito.</h2>
+  <p>A TREVIKA é um estúdio criativo voltado a ajudar pequenos negócios a apresentarem suas ideias com clareza e personalidade. Unimos design, conteúdo e comunicação para desenvolver materiais digitais alinhados aos objetivos de cada projeto.</p>
+</div></div></section>
+
+<section class="contact" id="contato"><div class="container">
+  <div class="eyebrow">Vamos conversar?</div><h2>Seu próximo projeto começa aqui.</h2>
+  <p>Conte sua ideia e solicite um orçamento personalizado.</p>
+  <a class="btn" id="instagramLink" href="https://www.instagram.com/trevika.studio/" target="_blank" rel="noopener">Falar com a TREVIKA</a>
+  <p style="font-size:12px;margin-top:15px">Instagram: @trevika.studio — confirme e ajuste o endereço caso escolha outro perfil.</p>
+</div></section>
+</main>
+<footer><div class="container">© <span id="year"></span> TREVIKA Estúdio Criativo. Todos os direitos reservados.</div></footer>
+
+<script>
+  let selectedPlan = "";
+  function money(value) {
+    return value.toLocaleString("pt-BR",{style:"currency",currency:"BRL"});
+  }
+  function calculate() {
+    const price = Number(document.getElementById("service").value);
+    const quantity = Math.max(1,Math.min(50,Number(document.getElementById("quantity").value)||1));
+    document.getElementById("total").textContent = money(price*quantity);
+  }
+  function choosePlan(plan) {
+    selectedPlan = plan;
+  }
+  function sendQuote() {
+    const service = document.getElementById("service");
+    const quantity = Math.max(1,Math.min(50,Number(document.getElementById("quantity").value)||1));
+    const total = document.getElementById("total").textContent;
+    const message = `Olá, TREVIKA! Gostaria de solicitar um orçamento. Serviço: ${service.options[service.selectedIndex].text}. Quantidade: ${quantity}. Estimativa: ${total}.`;
+    window.open("https://www.instagram.com/trevika.studio/","_blank");
+    alert("Copie esta mensagem e envie pelo Direct:\n\n"+message);
+  }
+  document.getElementById("year").textContent = new Date().getFullYear();
+  calculate();
+</script>
+</body>
+</html>
